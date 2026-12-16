@@ -1,3 +1,3 @@
 mahsulot = "Kitob"
-narx = 45_000
+narx = 55_000
 print(f"{mahsulot}: {narx:,} so‘m")
